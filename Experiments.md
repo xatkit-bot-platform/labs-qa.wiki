@@ -69,4 +69,46 @@ NPs are not simple molecules itself and therefore composed of three layers i.e. 
 
 # Question answering in medium texts (< 1024 tokens)
 
+## Example 1
+
+Extracted from https://www.scientificamerican.com/article/first-nuclear-detonation-created-impossible-quasicrystals/
+
+Scientists searching for quasicrystals—so-called ‘impossible’ materials with unusual, non-repeating structures—have identified one in remnants of the world’s first nuclear bomb test.
+
+The previously unknown structure, made of iron, silicon, copper and calcium, probably formed from the fusion of vapourized desert sand and copper cables. Similar materials have been synthesized in the laboratory and identified in meteorites, but this one, described in Proceedings of the National Academy of Sciences on 17 May, is the first example of a quasicrystal with this combination of elements.
+
+Quasicrystals contain building blocks of atoms that—unlike those in ordinary crystals—do not repeat in a regular, brickwork-like pattern. Whereas ordinary crystal structures look identical after being translated in certain directions, quasicrystals have symmetries that were once considered impossible: for example, some have pentagonal symmetry, and so look the same if rotated by one-fifth of a full twist.
+
+Materials scientist Daniel Shechtman, now at the Technion Israel Institute of Technology in Haifa, first discovered such an impossible symmetry in a synthetic alloy in 1982. It had pentagonal symmetry when rotated in each of various possible directions, something that would occur if its building blocks were icosahedral—that is, had a regular shape with 20 faces. Many researchers initially questioned Shechtman’s findings, because it is mathematically impossible to fill space using only icosahedrons. Shechtman ultimately won the 2011 Nobel Prize in Chemistry for the discovery.
+
+At around the same time, Paul Steinhardt, a theoretical physicist now at Princeton University in New Jersey, and his collaborators had begun to theorize the possible existence of non-repeating 3D structures. These had the same symmetry as an icosahedron, but were assembled from building blocks of several different types, which never repeated in the same pattern—thus explaining why the mathematics of symmetrical crystals had missed them. Mathematical physicist Roger Penrose, now at the University of Oxford, UK, and other researchers had previously discovered analogous patterns in two dimensions, which are called Penrose tilings.
+
+Steinhardt recalls the moment in 1982 when he first saw the experimental data from Shechtman’s discovery and compared it with his theoretical predictions. “I stood up from my desk and went and looked at our pattern, and you couldn’t tell the difference,” he says. “So that was kind of an amazing moment.”
+
+In subsequent years, materials scientists synthesized several types of quasicrystal, expanding the range of possible forbidden symmetries. And Steinhardt and his colleagues later found the first naturally occurring ‘icosahedrite’ in fragments from a meteorite recovered on the Kamchatka Peninsula in Eastern Siberia. This quasicrystal probably formed in a collision between two asteroids in the early Solar System, Steinhardt says. Some of the lab-made quasicrystals were also produced by smashing materials together at high speed, so Steinhardt and his team wondered whether the shockwaves from nuclear explosions might form quasicrystals, too.
+
+| Question | ktrapeznikov/albert-xlarge-v2-squad-v2 | twmkn9/albert-base-v2-squad2 | mrm8488/bert-tiny-5-finetuned-squadv2 | bert-large-uncased-whole-word-masking-finetuned-squad | distilbert-base-cased-distilled-squad |
+|-----|-----|-----|-----|-----|-----|
+|What was the structure made of? | 640 | 640 | 633 | 633 | 657 |
+|What do quasicrystals contain? | 640 | 640 | 634 | 634 | 659 |
+|What did Daniel Shechtman discover? | 641 | 641 | 634 | 634 | 658 | 
+|What does icosahedral mean? | 641 | 641 | 633 | 633 | 659 |
+|Why researchers questioned Shechtman? | 640 | 640 | 633 | 633 | 657 | 
+|What is Paul Steinhardt researching? | 641 | 641 | 633 | 633 | 657 |
+|Who discovered Penrose tilings? | 641 | 641 | 633 | 633 | 657 |
+|Where was the icosahedrite found? | 643 | 643 | 635 | 635 | 660 | 
+
+| Question | ktrapeznikov/albert-xlarge-v2-squad-v2 | twmkn9/albert-base-v2-squad2 | mrm8488/bert-tiny-5-finetuned-squadv2 | bert-large-uncased-whole-word-masking-finetuned-squad | distilbert-base-cased-distilled-squad |
+|-----|-----|-----|-----|-----|-----|
+|[1] What was the structure made of? | [1] iron, silicon, copper and calcium | [1] iron, silicon, copper and calcium | [3] pentagonal symmetry | [1] iron, silicon, copper and calcium | [1] iron, silicon, copper and calcium | 
+|[2] What do quasicrystals contain? | [2] building blocks of atoms | [2] building blocks of atoms | [2] building blocks of atoms | [2] building blocks of atoms | [2] building blocks of atoms | 
+|[3] What did Daniel Shechtman discover? | [3] impossible symmetry in a synthetic alloy | [3] impossible symmetry | [-1]  | [3] an impossible symmetry | [3] an impossible symmetry | 
+|[3] What does icosahedral mean? | [3] had a regular shape with 20 faces | [3] had a regular shape with 20 faces | [4] symmetry | [3] regular shape with 20 faces | [3] regular shape with 20 faces | 
+|[3] Why researchers questioned Shechtman? | [3] it is mathematically impossible to fill space using only icosahedrons | [3] it is mathematically impossible to fill space using only icosahedrons | [3] it is mathematically impossible to fill space using only icosahedrons | [3] it is mathematically impossible to fill space using only icosahedrons | [3] it is mathematically impossible to fill space using only icosahedrons | 
+|[4] What is Paul Steinhardt researching? | [6] materials | [0] quasicrystals | [4] theoretical physicist | [4] non - repeating 3d structures | [0] quasicrystals | 
+|[4] Who discovered Penrose tilings? | [4] roger penrose, now at the university of oxford, uk, and other researchers | [4] roger penrose | [5] shechtman | [4] roger penrose | [4] Roger Penrose | 
+|[6] Where was the icosahedrite found? | [6] kamchatka peninsula in eastern siberia | [6] kamchatka peninsula in eastern siberia | [6] eastern siberia | [6] kamchatka peninsula in eastern siberia | [6] Kamchatka Peninsula in Eastern Siberia | 
+
+
+
 # Question Answering in large texts (> 1024 tokens)
