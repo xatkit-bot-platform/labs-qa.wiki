@@ -98,6 +98,10 @@ In subsequent years, materials scientists synthesized several types of quasicrys
 |Who discovered Penrose tilings? | 641 | 641 | 633 | 633 | 657 |
 |Where was the icosahedrite found? | 643 | 643 | 635 | 635 | 660 | 
 
+The index in the questions refers to the paragraph where the answer lies.
+
+The index in the answers refers to the paragraph where it has been extracted (-1 means that no answer was found)
+
 | Question | ktrapeznikov/albert-xlarge-v2-squad-v2 | twmkn9/albert-base-v2-squad2 | mrm8488/bert-tiny-5-finetuned-squadv2 | bert-large-uncased-whole-word-masking-finetuned-squad | distilbert-base-cased-distilled-squad |
 |-----|-----|-----|-----|-----|-----|
 |[1] What was the structure made of? | [1] iron, silicon, copper and calcium | [1] iron, silicon, copper and calcium | [3] pentagonal symmetry | [1] iron, silicon, copper and calcium | [1] iron, silicon, copper and calcium | 
