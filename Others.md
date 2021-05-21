@@ -9,6 +9,15 @@ With Haystack it is possible to use a [retriever](https://haystack.deepset.ai/do
 * Embedding
 * DPR
 
+# DPR
+
+Paper: [Dense Passage Retrieval for Open-Domain Question Answering](https://arxiv.org/pdf/2004.04906.pdf)
+
+Code: https://github.com/facebookresearch/DPR
+
+HF Doc: https://huggingface.co/transformers/model_doc/dpr.html
+
+max_position_embeddings = 512 (?)
 
 # Links
 
