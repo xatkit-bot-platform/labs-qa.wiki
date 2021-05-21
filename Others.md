@@ -19,8 +19,20 @@ HF Doc: https://huggingface.co/transformers/model_doc/dpr.html
 
 max_position_embeddings = 512 (?)
 
+# TAPAS
+
+Paper: [TAPAS: Weakly Supervised Table Parsing via Pre-training](https://www.aclweb.org/anthology/2020.acl-main.398.pdf)
+
+Code: https://github.com/google-research/tapas
+
+HF Doc: https://huggingface.co/transformers/model_doc/tapas.html
+
+max_position_embeddings = 1024
+
+# Multi-lingual models
+
+https://huggingface.co/transformers/multilingual.html
+
 # Links
 
-LONG RANGE ARENA: A BENCHMARK FOR EFFICIENT TRANSFORMERS
-
-* https://arxiv.org/pdf/2011.04006.pdf
+[LONG RANGE ARENA: A BENCHMARK FOR EFFICIENT TRANSFORMERS](https://arxiv.org/pdf/2011.04006.pdf)
