@@ -1,3 +1,5 @@
+This page shows a list with some solutions or approaches to make transformers able to deal with large inputs (that is, > 512 tokens at least) 
+
 # Some readings
 
 [Hugging Face Reads, Feb. 2021 - Long-range Transformers](https://huggingface.co/blog/long-range-transformers)
