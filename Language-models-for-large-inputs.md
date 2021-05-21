@@ -1,0 +1,25 @@
+# BigBird
+
+Paper: [Big Bird: Transformers for Longer Sequences](https://arxiv.org/pdf/2007.14062.pdf)
+
+Code: https://github.com/google-research/bigbird
+
+HF Doc: https://huggingface.co/transformers/model_doc/bigbird.html
+
+max_position_embeddings = 4096
+
+BigBird is a new self-attention scheme that has complexity of O(n), which allows for sequence lengths of up to 4,096 items
+
+"Right now, BigBird is encoder only so it doesn't generate text. Causal attention with the global memory is a bit weird, but we could probably do it. GPT-3 is only using a sequence length of 2048. In most of our paper, we use 4096, but we can go much larger 16k+. Of course, we don't nearly have as many parameters as GPT-3, so our generalization may not be as good." - Philip Pham
+
+BigBird is just an attention mechanism and could actually be complementary to GPT-3.
+
+# Longformer
+
+Paper: [Longformer: The Long-Document Transformer](https://arxiv.org/pdf/2004.05150.pdf)
+
+Code: https://github.com/allenai/longformer
+
+HF Doc: https://huggingface.co/transformers/model_doc/longformer.html
+
+max_position_embeddings = ?
