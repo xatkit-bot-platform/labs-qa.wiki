@@ -1,3 +1,9 @@
+# Some readings
+
+[Hugging Face Reads, Feb. 2021 - Long-range Transformers](https://huggingface.co/blog/long-range-transformers)
+
+[Understanding BigBird's Block Sparse Attention](https://huggingface.co/blog/big-bird)
+
 # BigBird
 
 Paper: [Big Bird: Transformers for Longer Sequences](https://arxiv.org/pdf/2007.14062.pdf)
@@ -23,3 +29,27 @@ Code: https://github.com/allenai/longformer
 HF Doc: https://huggingface.co/transformers/model_doc/longformer.html
 
 max_position_embeddings = ?
+
+# Performer
+
+Paper: [Rethinking Attention with Performers](https://arxiv.org/pdf/2009.14794.pdf)
+
+# Reformer
+
+Paper: [Reformer: The Efficient Transformer](https://arxiv.org/pdf/2001.04451.pdf)
+
+Code: https://github.com/google/trax/tree/master/trax/models/reformer
+
+HF Doc: https://huggingface.co/transformers/model_doc/reformer.html
+
+max_position_embeddings = 4096
+
+# Transformer XL 
+
+(not a checkpoint for Q&A)
+
+Paper: [Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context](https://arxiv.org/pdf/1901.02860.pdf)
+
+Code: https://github.com/kimiyoung/transformer-xl
+
+HF Doc: https://huggingface.co/transformers/model_doc/transformerxl.html
