@@ -129,10 +129,3 @@ Code: https://github.com/zihangdai/xlnet/
 HF Doc: https://huggingface.co/transformers/model_doc/xlnet.html
 
 max_position_embeddings = ?
-
-
-# Links
-
-LONG RANGE ARENA: A BENCHMARK FOR EFFICIENT TRANSFORMERS
-
-* https://arxiv.org/pdf/2011.04006.pdf
