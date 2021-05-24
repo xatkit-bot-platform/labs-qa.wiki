@@ -1,3 +1,5 @@
+For these experiments we used the language models tested in [this article](https://tangibleai.com/benchmarking-bert-based-transformers-for-question-answering-and-reading-comprehension-tests/)
+
 # Question Answering in short texts (< 512 tokens)
 
 ## Example 1
