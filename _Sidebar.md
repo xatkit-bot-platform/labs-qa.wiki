@@ -5,5 +5,5 @@
   - [Language models](https://github.com/xatkit-bot-platform/labs-qa/wiki/Language-models)
   - [Language models for large inputs](https://github.com/xatkit-bot-platform/labs-qa/wiki/Language-models-for-large-inputs)
   - [Others](https://github.com/xatkit-bot-platform/labs-qa/wiki/Others)
-- [Experiments](https://github.com/xatkit-bot-platform/labs-qa/wiki/Experiments)
+- [Experiments](https://github.com/xatkit-bot-platform/labs-qa/wiki/BERT-Experiments)
 - [Benchmarks](https://github.com/xatkit-bot-platform/labs-qa/wiki/Benchmarks)
