@@ -1,4 +1,4 @@
-This page shows a list with some solutions or approaches to make transformers able to deal with large inputs (that is, > 512 tokens at least), making them more efficient, reducing the self-attention mechanism of the transformers (0(n^2)) which makes it difficult to scale to long inputs. 
+This page shows a list with some solutions or approaches to make transformers able to deal with large inputs (that is, > 512 tokens at least), making them more efficient, reducing the self-attention mechanism of the transformers (O(n^2)) which makes it difficult to scale to long inputs. 
 
 # Some readings
 
