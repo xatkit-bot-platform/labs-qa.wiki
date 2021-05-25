@@ -6,6 +6,8 @@ This page shows a list with some solutions or approaches to make transformers ab
 
 [Understanding BigBird's Block Sparse Attention](https://huggingface.co/blog/big-bird)
 
+[Efficient Transformers: A Survey](https://arxiv.org/pdf/2009.06732.pdf)
+
 # BigBird
 
 Paper: [Big Bird: Transformers for Longer Sequences](https://arxiv.org/pdf/2007.14062.pdf)
