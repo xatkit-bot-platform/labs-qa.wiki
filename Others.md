@@ -1,3 +1,12 @@
+# Open Domain QA
+
+* https://github.com/facebookresearch/DrQA/
+
+# Close Domain QA
+
+* (Not maintained) https://github.com/cdqa-suite/cdQA
+and a [guide](https://towardsdatascience.com/how-to-create-your-own-question-answering-system-easily-with-python-2ef8abc8eb5) to use it 
+
 # DPR
 
 Paper: [Dense Passage Retrieval for Open-Domain Question Answering](https://arxiv.org/pdf/2004.04906.pdf)
