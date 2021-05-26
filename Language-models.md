@@ -1,6 +1,6 @@
 This page shows a list of some of the most popular [transformers](https://arxiv.org/pdf/1706.03762.pdf),(i.e. language models based on the Transformer architecture).
 
-A more complete list cam be found [here](https://huggingface.co/transformers/pretrained_models.html) (including some details of the models), and all language models checkpoints can be found in the [huggingface web page](https://huggingface.co/models)
+A more complete list cam be found [here](https://huggingface.co/transformers/pretrained_models.html) (including some details of the models), and all language models checkpoints can be found in the [huggingface web page](https://huggingface.co/models), where there are also fine-tuned models for specific downstream tasks or with specific datasets.
 
 # ALBERT
 
