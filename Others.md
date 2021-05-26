@@ -101,6 +101,8 @@ Haystack pipeline architecture:
 
 ![image](https://raw.githubusercontent.com/deepset-ai/haystack/master/docs/_src/img/concepts_haystack_handdrawn.png)
 
+Haystack main components:
+
 1.  **FileConverter**: Extracts pure text from files (pdf, docx, pptx, html, and many more).
 2.  **PreProcessor**: Cleans and splits the text into smaller chunks.
 3.  **DocumentStore**: Database storing the documents, metadata, and vectors for our search.
