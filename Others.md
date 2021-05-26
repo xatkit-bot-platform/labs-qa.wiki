@@ -32,7 +32,3 @@ max_position_embeddings = 1024
 # Multi-lingual models
 
 https://huggingface.co/transformers/multilingual.html
-
-# Links
-
-[LONG RANGE ARENA: A BENCHMARK FOR EFFICIENT TRANSFORMERS](https://arxiv.org/pdf/2011.04006.pdf)
