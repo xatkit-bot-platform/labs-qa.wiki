@@ -1,3 +1,9 @@
-* Attention: ......
+# labs-qa
 
-Since self-attention can link (or "attend") each item in the sequence to every other item, the computational and memory complexity of self-attention is O(n^2), where n is the maximum sequence length that can be processed. This puts a practical limit on sequence length, around 512 items, that can be handled by current hardware. (BERT's maximum length is 512 tokens)
+- [Q&A Language models](https://github.com/xatkit-bot-platform/labs-qa/wiki/Home)
+  - [Language models](https://github.com/xatkit-bot-platform/labs-qa/wiki/Language-models)
+  - [Language models for large inputs](https://github.com/xatkit-bot-platform/labs-qa/wiki/Language-models-for-large-inputs)
+  - [Others](https://github.com/xatkit-bot-platform/labs-qa/wiki/Others)
+- [Q&A Datasets](https://github.com/xatkit-bot-platform/labs-qa/wiki/Q&A-Datasets)
+- [BERT Experiments](https://github.com/xatkit-bot-platform/labs-qa/wiki/BERT-Experiments)
+- [Benchmarks](https://github.com/xatkit-bot-platform/labs-qa/wiki/Benchmarks)
