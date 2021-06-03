@@ -1,3 +1,5 @@
+# Experiments
+
 For these experiments we used the language models tested in [this article](https://tangibleai.com/benchmarking-bert-based-transformers-for-question-answering-and-reading-comprehension-tests/) (available at [huggingface](https://huggingface.co/models)), which are BERT-type language models. We also tested 2 language models for large inputs of text, which are [mrm8488/longformer-base-4096-finetuned-squadv2](https://huggingface.co/mrm8488/longformer-base-4096-finetuned-squadv2) and [google/bigbird-base-trivia-itc](https://huggingface.co/google/bigbird-base-trivia-itc)
 
 The experiments are available at [experiments.pdf](https://github.com/xatkit-bot-platform/labs-qa/blob/main/docs/experiments.pdf), where, for each example text, we make some questions and collect the answers (note that all the questions are answerable). The green cells contain correct answers, and the yellow ones contain half-correct answers.
@@ -8,4 +10,6 @@ The next table shows the % of correct answers for each tested model (the total n
 
 ||ktrapeznikov/albert-xlarge-v2-squad-v2|twmkn9/albert-base-v2-squad2 |mrm8488/bert-tiny-5-finetuned-squadv2 |bert-large-uncased-whole-word-masking-finetuned-squad |distilbert-base-cased-distilled-squad|mrm8488/longformer-base-4096-finetuned-squadv2|google/bigbird-base-trivia-itc
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Correct answers (%)|92.300|69.200|48.100|73.100|78.800|67.300|15.400|
+|Correct answers (%)|92.300|69.200|48.100|73.100|78.800|67.300|15.400|ç
+
+# Benchmarks
