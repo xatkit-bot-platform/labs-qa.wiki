@@ -32,7 +32,7 @@ Code: https://github.com/allenai/longformer
 
 HF Doc: https://huggingface.co/transformers/model_doc/longformer.html
 
-max_position_embeddings = ?
+max_position_embeddings = 4096
 
 # Performer
 
